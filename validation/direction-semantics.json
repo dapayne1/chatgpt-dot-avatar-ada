@@ -1,0 +1,116 @@
+{
+  "directions": [
+    {
+      "label": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "evidence": "Nose is centered horizontally, both pupils sit high in the lenses, and the lifted chin exposes its underside."
+    },
+    {
+      "label": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Nose shifts slightly to screen-right while high pupils and a visible underside of the chin retain the upward pitch."
+    },
+    {
+      "label": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Nose projects right of the hair center, the right cheek narrows, and the eyes sit high above the exposed chin."
+    },
+    {
+      "label": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Nose approaches the right outline and the pupil line remains visibly above the level-right pose."
+    },
+    {
+      "label": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "evidence": "Nose is on the screen-right contour, the rear cheek is broad, and the glasses are approximately level."
+    },
+    {
+      "label": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "Nose remains on the right contour and drops below the level-right pose with more crown exposed."
+    },
+    {
+      "label": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "Nose is right of the hair center, and crown and brow cover more of the upper face as the eyes dip."
+    },
+    {
+      "label": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "Nose remains right of center but moves inward, with the lowered glasses and prominent crown making downward pitch dominant."
+    },
+    {
+      "label": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "evidence": "Nose and lenses center between the shoulders, glasses are low, and the top of the hair dominates."
+    },
+    {
+      "label": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Nose shifts slightly left of the centered down pose while lenses stay low and crown remains broad."
+    },
+    {
+      "label": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Nose and mouth shift left of the bob center, and low glasses and exposed crown show the downward tilt."
+    },
+    {
+      "label": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Nose nears the left face edge and sits lower than the level-left nose, with the crown still clearly visible."
+    },
+    {
+      "label": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "evidence": "Nose projects left, the right-side ear and cheek are exposed, and the bridge sits level above the mouth."
+    },
+    {
+      "label": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Nose remains near the left outline and rises over the level-left pose while more underside of the chin appears."
+    },
+    {
+      "label": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Nose remains left of the bob center and the eyes move higher with a visibly lifted chin."
+    },
+    {
+      "label": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Nose moves inward but remains left of center, and both eyes sit high above the exposed underside of the chin."
+    }
+  ]
+}

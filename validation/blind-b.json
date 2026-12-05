@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "horizontal-1",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s nose and pupils point to screen-right, with the visible ear on the opposite side. B reverses those cues."
+    },
+    {
+      "pair": "horizontal-2",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A’s face sits left of the hair mass and the visible ear is on the right. B’s face projects right and the ear is on the left."
+    },
+    {
+      "pair": "horizontal-3",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A presents a rightward face and nose contour. B presents a leftward nose and a visible right-side ear."
+    },
+    {
+      "pair": "horizontal-4",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "The face projects rightward in A and leftward in B, as shown by the nose and near-ear placement."
+    },
+    {
+      "pair": "horizontal-5",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "The turned-down face projects just left of center in A and clearly right in B, with the visible ears on opposite sides."
+    },
+    {
+      "pair": "horizontal-6",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "The exposed side of the face and visible ear indicate leftward yaw in A and rightward yaw in B."
+    },
+    {
+      "pair": "horizontal-7",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s nose projects toward screen-right. B’s face and lenses sit slightly left of the head center, with the ear exposed on the right."
+    },
+    {
+      "pair": "vertical-1",
+      "A": "up",
+      "B": "down",
+      "reason": "A exposes the underside of the chin and lifts the gaze. B dips the chin and shows more of the crown."
+    },
+    {
+      "pair": "vertical-2",
+      "A": "up",
+      "B": "down",
+      "reason": "A has a raised chin and upturned face. B angles both glasses and chin down."
+    },
+    {
+      "pair": "vertical-3",
+      "A": "down",
+      "B": "up",
+      "reason": "A has a lowered brow and tucked chin. B lifts the nose, eyes and chin."
+    },
+    {
+      "pair": "vertical-4",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s chin and nose are visibly raised. B lowers the chin and shows more of the top of the head, though the tilt is subtler."
+    },
+    {
+      "pair": "vertical-5",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s gaze and chin are lifted. B’s chin is tucked and the crown is prominent."
+    },
+    {
+      "pair": "vertical-6",
+      "A": "down",
+      "B": "up",
+      "reason": "A tucks the chin and shows more crown. B lifts the face and gaze."
+    },
+    {
+      "pair": "vertical-7",
+      "A": "up",
+      "B": "down",
+      "reason": "A lifts the eyes and presents more chin. B’s chin dips relative to the shoulders and the crown is more visible."
+    }
+  ]
+}
